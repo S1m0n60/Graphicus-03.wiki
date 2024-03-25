@@ -40,10 +40,11 @@ Ce repertoire permet à un utilisateur avec des connaissance de base en électro
 | RaspberryPi-4  | 104.19$  |[Lien](https://www.amazon.ca/Raspberry-Mod%C3%A8le-2019-Quad-Bluetooth/dp/B07TC2BK1X/ref=sr_1_4_sspa?__mk_fr_CA=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=2R2GN2ET7TF9O&dib=eyJ2IjoiMSJ9.0fJ57wlhk78Jk017stAaA3lolV-JAuvfuVlCFLZApl4hunpdx-3zLPQ1OHipfXXNS883dYJx9s9-gzShQqPcTMGcmT8EhxBIUW-5AM8rNXXW6B2427Pbh-iLrT539K4FYDBC2yD1QTv3EV8fR0ZsBEJ9tdoR3vWNa77wnq_71pyuzy0OJ0JAO-Xs-Vd-CFAzhskWzFI1amGNrfY8AkDUF6LK2tuigdDFRiDMnnfDteC7mvYIHw1EHs7Yb6SF8J6bdw-g2L7Kp1uAfPK-j7GkQtqBTSGQhUJqmq19zephzvk.CJcohr0MgfPe57X3J2P5sCvPY7IOjrVUvPyi3Exs-fE&dib_tag=se&keywords=Raspberry+pi+4&qid=1710957495&sprefix=raspberry+pi+4%2Caps%2C85&sr=8-4-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1&smid=A2748KFO7F9SYK) | 1 |
 
 # **Conception**
+<p style='text-align: justify;'>Cette section montre comment fabriquer, assembler et programmer un exemplaire de Graphicus-03. De plus, on explique certain choix de conception et propose des alternatives ou des façons d'optimiser la graveuse.</p>
+
+<p style='text-align: justify;'>Pour rendre cette page moin lourde, on sépare la conception en 3 "wiki" différent. En suivant l'ordre ci-dessous vous êtes en mesure de fabriquer la machine.</p>
 
 
-## **Électrique**
-
-## **Mécanique**
-
-## **Informatique**
+* *1.* [Mécanique]()
+* *2.* [Électrique]()
+* *3.* [Informatique]()
