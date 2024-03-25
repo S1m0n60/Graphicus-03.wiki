@@ -45,6 +45,6 @@ Ce repertoire permet à un utilisateur avec des connaissance de base en électro
 <p style='text-align: justify;'>Pour rendre cette page moin lourde, on sépare la conception en 3 "wiki" différent. En suivant l'ordre ci-dessous vous êtes en mesure de fabriquer la machine.</p>
 
 
-* *1.* [Mécanique]()
-* *2.* [Électrique]()
-* *3.* [Informatique]()
+* *1.* [Mécanique](https://github.com/S1m0n60/Graphicus-03/wiki/M%C3%A9canique)
+* *2.* [Électrique](https://github.com/S1m0n60/Graphicus-03/wiki/%C3%89lectrique)
+* *3.* [Informatique](https://github.com/S1m0n60/Graphicus-03/wiki/Informatique)
