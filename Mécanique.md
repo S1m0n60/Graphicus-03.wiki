@@ -27,7 +27,7 @@ Une fois imprimées, on recommande d'assembler les pièces en suivant les direct
 | Laser       | 24.99$       |1           |
 
 
-L'équipe propose un profil d'impression. Ce [profil](https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Impression3D/profilImpression.curaprofile) est le même profil "Cura" qui a été utilisé par l'équipe tout au long de la conception mécanique.</p>
+L'équipe propose un profil d'impression. Ce [profil](https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Impression3D/profilImpression.curaprofile) est le même profil "Cura" que celui utilisé par l'équipe tout au long de la conception mécanique.</p>
 
 ## **Chronology d'assemblage**
 <p style='text-align: justify;'> </p>
