@@ -6,7 +6,8 @@ Avant de commencer l'assemblage, on recommande de faire imprimer toutes les piè
 Une fois imprimées, on recommande d'assembler les pièces en suivant les directives proposées dans ce document.</p>
 
 ## **Vue globale**
-<embed src="https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Plan%26Devis/Graphicus-03.pdf" type="application/pdf">
+<object data="https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Plan%26Devis/Graphicus-03.pdf" type="application/pdf" width="100%">
+</object>
 
 ## **Liste des pièces à imprimer**
 <p style='text-align: justify;'>Le tableau ci-dessous énumère toutes les pièces à imprimer pour bien réaliser le projet.</p>
