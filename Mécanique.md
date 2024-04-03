@@ -6,7 +6,7 @@ Avant de commencer l'assemblage, on recommande de faire imprimer toutes les piè
 Une fois imprimées, on recommande d'assembler les pièces en suivant les directives proposées dans ce document.</p>
 
 ## **Vue globale**
-<img src="https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Plan%26Devis/Fichier_PNG/Graphicus-03.png" width="512"/>
+<img src= "https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Plan%26Devis/Fichier_PNG/Graphicus-03.png" width="512"/>
 
 ## **Liste des pièces à imprimer**
 <p style='text-align: justify;'>Le tableau ci-dessous énumère toutes les pièces à imprimer pour bien réaliser le projet.</p>
@@ -28,6 +28,9 @@ Une fois imprimées, on recommande d'assembler les pièces en suivant les direct
 |    Capot du boitier électrique    | [Liens](https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Impression3D/BoiteElectrique100.stl)    |1           |
 |    Boitier électrique    | [Liens](https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Impression3D/BoiteElectrique101.stl)    |1           |
 |    Support de l'écran tactile    | [Liens](https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Impression3D/BoiteElectrique103.stl)    |1           |
+|    Support de la poupée mobile    | [Liens](https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Impression3D/CNC001-2102.STL)    |1           |
+|    Rail de la poupée mobile    | [Liens](https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Impression3D/CNC001-2103.STL)    |1           |
+
 
 
 
