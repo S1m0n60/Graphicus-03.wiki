@@ -46,13 +46,26 @@ La figure suivante montre le resultat attendu à la fin de l'assemblage.
 <img src= "https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Plan%26Devis/Fichier_PNG/CNC001-1000.PNG" width="512"/>
 
 <p style='text-align: justify;'>
-Pour rendre l'assemblage plus simple on recommande à l'utilisateur d'utiliser un niveau, un gallon à mesurer et une equerre pour s'assurer que les prochaines étapes soient bâti sur des bases solide.
+Pour rendre l'assemblage plus simple on recommande à l'utilisateur d'utiliser un niveau, un gallon à mesurer et une equerre. De plus, l'utilisation de ces outils permet d'assurer que les prochaines étapes de l'assemblage soit bâti sur des bases solide.
 </p>
 
 
-
 ### **2.Préhenseur**
-<p style='text-align: justify;'> </p>
+<p style='text-align: justify;'>L'assemblage du préhenseur est très simple puisqu'elle ne nécessite pas de mesure. Il suffit d'insérer les pièces à leurs endroit prédeterminé. 
+
+Les figures suivante montrent une vue éclaté du mécanisme principal du moteur et le résultat attendu à la fin de l'assemblage.
+</p>
+<img src= "https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Plan%26Devis/Fichier_PNG/CNC001-2210_eclate.PNG" width="512"/>
+
+<img src= "https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Plan%26Devis/Fichier_PNG/CNC001-2210.PNG" width="512"/>
+
+<p style='text-align: justify;'>Ensuite, on peut installer le mécanisme sur son système d'entrainement.
+</p>
+
+<img src= "https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Plan%26Devis/Fichier_PNG/CNC001-2200.PNG" width="512"/>
+
+
+
 
 ### **3.Poupée mobile**
 <p style='text-align: justify;'> </p>
