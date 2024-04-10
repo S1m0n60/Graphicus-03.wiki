@@ -9,7 +9,7 @@ La figure ci-dessous affiche les branchements électrique sur la carte du raspbe
 </p>
 <img src= "https://github.com/S1m0n60/Graphicus-03/blob/main/Electrique/planPI4.PNG" width="512"/>
 
-Ce plan est une toute petite partie du plan complet du projet. Le plan au complet est disponible [ici](https://github.com/S1m0n60/Graphicus-03/blob/main/Electrique/Team%20L%C3%A9vis%20et%20co.pdf).
+Noter que ce plan est une toute petite partie du plan complet du projet. Le plan au complet est disponible [ici](https://github.com/S1m0n60/Graphicus-03/blob/main/Electrique/Team%20L%C3%A9vis%20et%20co.pdf).
 
 ## **Schéma de raccordement**
 
