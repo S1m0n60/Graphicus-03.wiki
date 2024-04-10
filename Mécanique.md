@@ -37,10 +37,17 @@ Une fois imprimées, on recommande d'assembler les pièces en suivant les direct
 L'équipe propose un profil d'impression. Ce [profil](https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Impression3D/profilImpression.curaprofile) est le même profil "Cura" qui a été utilisé par l'équipe tout au long de la conception mécanique.</p>
 
 ## **Chronology d'assemblage**
-<p style='text-align: justify;'> </p>
 
 ### **1.Cadre**
-<p style='text-align: justify;'> </p>
+<p style='text-align: justify;'>Le cadre est la partie centrale de l'assemblage de la machine. Pour être en mesure de bien l'assembler, il faut avoir les profilés d'aluminium, les plaques de renfort en "T", les équerres, les plaques de renfort triangulaires, les supports à moteur et les supports à plateau.
+
+La figure suivante montre le resultat attendu à la fin de l'assemblage.
+</p>
+<img src= "https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Plan%26Devis/Fichier_PNG/CNC001-1000.PNG" width="512"/>
+
+
+
+
 
 ### **2.Préhenseur**
 <p style='text-align: justify;'> </p>
