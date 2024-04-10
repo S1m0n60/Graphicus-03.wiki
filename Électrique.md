@@ -54,3 +54,9 @@ Les figures ci-dessous montre une exemple d'utilisation de ces accessoires.
 <img src= "https://github.com/S1m0n60/Graphicus-03/blob/main/Electrique/multibrin.jpg" width="512"/>
 
 
+## **Navigation**
+
+* [Section principale](https://github.com/S1m0n60/Graphicus-03/wiki)
+* [Section mécanique](https://github.com/S1m0n60/Graphicus-03/wiki/M%C3%A9canique)
+* [Section informatique](https://github.com/S1m0n60/Graphicus-03/wiki/Informatique)
+
