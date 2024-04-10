@@ -39,6 +39,7 @@ La figure ci-dessous montre le circuit à réaliser.
 
 <p style='text-align: justify;'>Le circuit peut être réalisé de plusieurs manière différente. Par contre, l'équipe recommande de fabriquer le circuit sur une plaquette de développement de type "ProtoBoard" à cause de ses connection soudées, rendant les contacts plus fiable.
 </p>
+<img src= "https://github.com/S1m0n60/Graphicus-03/blob/main/Electrique/protoboard.jpg" width="512"/>
 
 ### **3.Raccordement final**
 <p style='text-align: justify;'>Une fois la boite électrique assemblée et le circuit du laser fabriqué, la machine au complet est prête à être raccordée.
