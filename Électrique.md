@@ -3,6 +3,10 @@
 Cette section montre les étapes à suivre pour réaliser la partie électrique de la graveuse. Soit l'assemblage de la boite électrique, la fabrication du circuit du laser et le raccordement final des capteurs et des actionneurs.
 </p>
 
+## **Schéma du système électrique global**
+<img src= "https://github.com/S1m0n60/Graphicus-03/blob/main/Electrique/elecGlobal.png" width="512"/>
+
+
 ## **Plan électrique**
 <p style='text-align: justify;'>
 La figure ci-dessous affiche les branchements électrique sur la carte du raspberryPi.
@@ -14,12 +18,12 @@ Noter que ce plan est une toute petite partie du plan complet du projet. Le plan
 >[!NOTE]
 > Pour effectuer des modifications du plan électrique sur votre propre itération de Graphicus-03, le [projet](https://github.com/S1m0n60/Graphicus-03/tree/main/Electrique/Team%20L%C3%A9vis%20et%20co) Autocad est disponible dans le répertoire.
 
-## **Schéma de raccordement**
-
-
 ## **Chronology de l'assemblage**
 
 ### **1.Boite électrique**
+
+<img src= "https://github.com/S1m0n60/Graphicus-03/blob/main/Electrique/boiteElectrique.png" width="512"/>
+
 
 ### **2.Laser**
 
