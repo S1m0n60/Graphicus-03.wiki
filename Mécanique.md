@@ -92,5 +92,11 @@ La figure suivante montre le résultat final de la partie mécanique de la grave
 
 <img src= "https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Plan%26Devis/Fichier_PNG/CNC001-0000.PNG" width="512"/>
 
+## **Navigation**
+
+* [Section principale](https://github.com/S1m0n60/Graphicus-03/wiki)
+* [Section électrique](https://github.com/S1m0n60/Graphicus-03/wiki/%C3%89lectrique)
+* [Section informatique](https://github.com/S1m0n60/Graphicus-03/wiki/Informatique)
+
 
 
