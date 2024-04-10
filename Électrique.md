@@ -11,7 +11,10 @@ La figure ci-dessous affiche les branchements électrique sur la carte du raspbe
 
 Noter que ce plan est une toute petite partie du plan complet du projet. Le plan au complet est disponible [ici](https://github.com/S1m0n60/Graphicus-03/blob/main/Electrique/Team%20L%C3%A9vis%20et%20co.pdf).
 
+>[!NOTE] Pour effectuer des modifications du plan électrique sur votre propre itération de Graphicus-03, le [projet](https://github.com/S1m0n60/Graphicus-03/tree/main/Electrique/Team%20L%C3%A9vis%20et%20co) Autocad est disponible dans le répertoire.
+
 ## **Schéma de raccordement**
+
 
 ## **Chronology de l'assemblage**
 
