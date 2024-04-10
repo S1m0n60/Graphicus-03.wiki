@@ -45,7 +45,9 @@ La figure suivante montre le resultat attendu à la fin de l'assemblage.
 </p>
 <img src= "https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Plan%26Devis/Fichier_PNG/CNC001-1000.PNG" width="512"/>
 
-
+<p style='text-align: justify;'>
+Pour rendre l'assemblage plus simple on recommande à l'utilisateur d'utiliser un niveau, un gallon à mesurer et une equerre pour s'assurer que les prochaines étapes soient bâti sur des bases solide.
+</p>
 
 
 
