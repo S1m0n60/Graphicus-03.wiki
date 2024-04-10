@@ -21,10 +21,21 @@ Noter que ce plan est une toute petite partie du plan complet du projet. Le plan
 ## **Chronology de l'assemblage**
 
 ### **1.Boite électrique**
+<p style='text-align: justify;'>
+Avant de fabriquer les câbles et de brancher les équipements, l'équipe recommande d'assembler le boitier électrique. Cette étape sauve beaucoup de temps perdu lorsqu'il est temps de faire le raccordement final.
 
+La figure ci-dessous montre où les différentes cartes doivent être placées.
+</p>
 <img src= "https://github.com/S1m0n60/Graphicus-03/blob/main/Electrique/boiteElectrique.png" width="512"/>
 
 
 ### **2.Laser**
+<p style='text-align: justify;'>Après l'assemblage de la boite électrique, on recommande de fabriquer le circuit du laser. On fabrique ce circuit dans le but de rendre le laser plus modulaire. Ce circuit permet d'utiliser n'importe quel diode laser car le circuit s'occupe de l'alimentation et du la modulation.
+
+La figure ci-dessous montre le circuit à réaliser.
+</p>
+
+<img src= "https://github.com/S1m0n60/Graphicus-03/blob/main/Electrique/laser.PNG" width="512"/>
+
 
 ### **3.Raccordement final**
