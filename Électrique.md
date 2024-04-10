@@ -37,5 +37,9 @@ La figure ci-dessous montre le circuit à réaliser.
 
 <img src= "https://github.com/S1m0n60/Graphicus-03/blob/main/Electrique/laser.PNG" width="512"/>
 
+<p style='text-align: justify;'>Le circuit peut être réalisé de plusieurs manière différente. Par contre, l'équipe recommande de faire le branchement sur une plaquette de développement de type "ProtoBoard" à cause de ses connection soudées, rendant les contacts plus fiable.
+</p>
+
+
 
 ### **3.Raccordement final**
