@@ -37,9 +37,20 @@ La figure ci-dessous montre le circuit à réaliser.
 
 <img src= "https://github.com/S1m0n60/Graphicus-03/blob/main/Electrique/laser.PNG" width="512"/>
 
-<p style='text-align: justify;'>Le circuit peut être réalisé de plusieurs manière différente. Par contre, l'équipe recommande de faire le branchement sur une plaquette de développement de type "ProtoBoard" à cause de ses connection soudées, rendant les contacts plus fiable.
+<p style='text-align: justify;'>Le circuit peut être réalisé de plusieurs manière différente. Par contre, l'équipe recommande de fabriquer le circuit sur une plaquette de développement de type "ProtoBoard" à cause de ses connection soudées, rendant les contacts plus fiable.
 </p>
 
-
-
 ### **3.Raccordement final**
+<p style='text-align: justify;'>Une fois la boite électrique assemblée et le circuit du laser fabriqué, la machine au complet est prête à être raccordée.
+
+Les [plans](https://github.com/S1m0n60/Graphicus-03/blob/main/Electrique/Team%20L%C3%A9vis%20et%20co.pdf) de raccordement guide tout au long des branchements.
+
+De plus, l'équipe recommande d'utiliser des câbles de type multibrins, des attaches auto-bloquantes et des attaches câbles collant lors du raccordement des actionneurs et des capteurs pour rendre les raccordements plus esthetique. 
+
+Les figures ci-dessous montre une exemple d'utilisation de ces accessoires.
+</p>
+<img src= "https://github.com/S1m0n60/Graphicus-03/blob/main/Electrique/ZipTieCollant.png" width="512"/>
+
+<img src= "https://github.com/S1m0n60/Graphicus-03/blob/main/Electrique/multibrin.jpg" width="512"/>
+
+
