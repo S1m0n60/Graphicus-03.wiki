@@ -1,8 +1,17 @@
 # **Conception électrique**
+<p style='text-align: justify;'>
+Cette section montre les étapes à suivre pour réaliser la partie électrique de la graveuse. Soit l'assemblage de la boite électrique, la fabrication du circuit du laser et le raccordement final des capteurs et des actionneurs.
+</p>
 
-## **Schéma du système électrique**
+## **Plan électrique**
+<p style='text-align: justify;'>
+La figure ci-dessous affiche les branchements électrique sur la carte du raspberryPi.
+</p>
+<img src= "https://github.com/S1m0n60/Graphicus-03/blob/main/Electrique/planPI4.PNG" width="512"/>
 
-## **Vue de la boite électrique**
+Ce plan est une toute petite partie du plan complet du projet. Le plan au complet est disponible [ici](https://github.com/S1m0n60/Graphicus-03/blob/main/Electrique/Team%20L%C3%A9vis%20et%20co.pdf).
+
+## **Schéma de raccordement**
 
 ## **Chronology de l'assemblage**
 
