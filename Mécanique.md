@@ -38,7 +38,7 @@ L'équipe propose un profil d'impression. Ce [profil](https://github.com/S1m0n60
 
 ## **Chronologie d'assemblage**
 
-### **1.Cadre**
+### **1. Cadre**
 <p style='text-align: justify;'>Le cadre est la partie centrale de l'assemblage de la machine. Pour être en mesure de bien l'assembler, il faut avoir les profilés d'aluminium, les plaques de renfort en "T", les équerres, les plaques de renfort triangulaires, les supports à moteur et les supports à plateau.
 
 Les figures suivantes montrent le résultat attendu à la fin de l'assemblage du cadre et le rail qui est installé sur le cadre. 
@@ -52,7 +52,7 @@ Les figures suivantes montrent le résultat attendu à la fin de l'assemblage du
 Pour rendre l'assemblage plus simple, il est recommandé d'utiliser un niveau, un gallon à mesurer et une équerre. De plus, l'utilisation de ces outils permet d'assurer que les prochaines étapes de l'assemblage soient bâties sur des bases solides.
 </p>
 
-### **2.Préhenseur**
+### **2. Préhenseur**
 <p style='text-align: justify;'>L'assemblage du préhenseur est très simple puisqu'elle ne nécessite pas de mesure. Il suffit d'insérer les pièces à leur endroit prédéterminé. 
 
 Les figures suivante montrent une vue éclaté du mécanisme principal du moteur et le résultat attendu à la fin de l'assemblage.
@@ -66,7 +66,7 @@ Les figures suivante montrent une vue éclaté du mécanisme principal du moteur
 
 <img src= "https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Plan%26Devis/Fichier_PNG/CNC001-2200.PNG" width="512"/>
 
-### **3.Poupée mobile**
+### **3. Poupée mobile**
 <p style='text-align: justify;'>L'assemblage de la poupée mobile est encore plus simple que l'assemblage du préhenseur.
 
 Il suffit d'avoir les pièces ci-dessous en main, et le tour est joué.
@@ -74,7 +74,7 @@ Il suffit d'avoir les pièces ci-dessous en main, et le tour est joué.
 
 <img src= "https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Plan%26Devis/Fichier_PNG/CNC001-2100.PNG" width="512"/>
 
-### **4.Plateau mobile**
+### **4. Plateau mobile**
 <p style='text-align: justify;'>Avec le préhenseur et la poupée mobile en main,on peut faire l'assemblage du plateau mobile.
 
 La figure ci-dessous montre à quoi l'assemblage doit ressembler après l'avoir assemblé.
@@ -84,7 +84,7 @@ La figure ci-dessous montre à quoi l'assemblage doit ressembler après l'avoir 
 
 
 
-### **5.Assemblage final**
+### **5. Assemblage final**
 <p style='text-align: justify;'>Finalement, on assemble le plateau mobile et le cadre ensemble. Si le cadre est droit et que le plateau est bien installé, l'étape sera très simple.
 
 La figure suivante montre le résultat final de la partie mécanique de la graveuse.
