@@ -46,7 +46,7 @@ Comme pour Vscode, il suffit d'écrire quelque ligne dans l'invite de commande p
 
 ~~~
 sudo apt update
-sudo apt install python3 idle3
+sudo apt install python3-pip
 ~~~
 
 #### **Connection au repertoire**
@@ -69,7 +69,7 @@ git config --global user.email "Toncourriel@tondomaine.com"
 </p>
 
 ~~~
-mkdir Graphicus
+mkdir (Chemin au choix)/Graphicus
 cd Graphicus
 git clone https://github.com/S1m0n60/Graphicus-03
 ~~~
@@ -77,8 +77,77 @@ git clone https://github.com/S1m0n60/Graphicus-03
 <p style='text-align: justify;'> Voila, la configuration est terminé. On peut maintenant commencer l'intégration.
 </p>
 
-### **2.Routine principale**
+### **2.Première compilation du programme**
+<p style='text-align: justify;'>Ici, on explique les étapes à suivre pour importer le programme principal ainsi que les librairies requise pour la compilation du programme.
+</p>
 
-### **3.Routine de mouvement**
+#### **Installation des librairies**
+<p style='text-align: justify;'>Encore dans l'invité de commande, il suffit d'écrire chacune des commandes suivante. Ces commandes servent à importer des qui viennent du web.
+</p>
 
-### **4.Routine de traitement d'image**
+~~~
+pip install PySide2
+~~~
+
+~~~
+pip install tkinter
+~~~
+
+~~~
+pip install xml.dom
+~~~
+~~~
+pip install svgpath2mpl
+~~~
+~~~
+pip install math
+~~~
+~~~
+pip install queue
+~~~
+~~~
+pip install time
+~~~
+~~~
+pip install RPi.GPIO
+~~~
+~~~
+pip install threading
+~~~
+
+#### **Première compilation du programme**
+<p style='text-align: justify;'>Il est maintenant temps de vérifier que tout les dépendances de chaque programme sont fonctionnel. Avant d'exécuter cette étape, on recommande de ne pas connecter le RaspberryPi à ses actionneur. On commence par écrire les commandes suivante.
+</p>
+
+~~~
+code (Chemin vers le clone du répertoire)\Graphicus\Informatique\graphicus03.py
+~~~
+<p style='text-align: justify;'>Maintenant, c'est l'heure d'avoir du plaisir. Utiliser la commande "Ctrl+Alt+N" pour compiler le programme en entier. Ensuite,régler les problèmes de programmation s'il y en a.
+</p>
+
+
+### **3.Première mise en marche**
+<p style='text-align: justify;'>Félicitation, c'est maintenant l'heure de faire le test final de votre propre version de Graphicus-03. Pour bien effectuer cette première mise en marche, tout les raccordements électrique de la machine doivent être fait et la graveuse doit être sous tension. 
+
+Les commandes suivante vont démarrer l'execution de la machine.
+
+</p>
+
+~~~
+cd (Chemin vers le clone du répertoire)\Graphicus\Informatique
+~~~
+~~~
+python3 graphicus03.py
+~~~
+
+<p style='text-align: justify;'>Une fois démarré, l'interface d'utilisateur s'ouvrira et la machine va attendre votre choix de gravure. Au choix d'une image, la machine executera sa séquence normale.
+
+Félicitation, vous êtes maintenant propriétaire d'une graveuse à verres.
+
+</p>
+
+## **Navigation**
+
+* [Section principale](https://github.com/S1m0n60/Graphicus-03/wiki)
+* [Section mécanique](https://github.com/S1m0n60/Graphicus-03/wiki/M%C3%A9canique)
+* [Section électrique](https://github.com/S1m0n60/Graphicus-03/wiki/%C3%89lectrique)
