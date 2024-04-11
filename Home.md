@@ -1,20 +1,20 @@
 # **Graphicus-03**
-<p style='text-align: justify;'> Graphicus-03 est un machine qui permet à l'opérateur de graver une image au choix sur un verre.
-Ce repertoire permet à un utilisateur avec des connaissance de base en électronique, mécanique et informatique de fabriquer et mettre en marche un exemplaire de ce projet.</p>
+<p style='text-align: justify;'>Graphicus-03 est une machine qui permet à l'opérateur de graver une image au choix sur un verre.
+Ce répertoire permet à un utilisateur avec des connaissances de base en électronique, mécanique et informatique de fabriquer et mettre en marche un exemplaire de ce projet.</p>
 
 # **Comment ça fonctionne**
-<p style='text-align: justify;'>Lorsque la machine est prête à l'opération, l'utilisateur peut choisir l'image à graver à l'aide de l'interface tactile. L'image peut être sélectionner à partir du répertoir interne de la machine ou à partir d'une clé USB.</p>
+<p style='text-align: justify;'>Lorsque la machine est prête à l'opération, l'utilisateur peut choisir l'image à graver à l'aide de l'interface tactile. L'image peut être sélectionnée à partir du répertoire interne de la machine ou à partir d'une clé USB.</p>
 
-<p style='text-align: justify;'>Avant de démarrer, on doit installer solidement le verre dans la zone de travail. D'abord, desserrer la buté de la poupée mobile et l'anneau extérieur du préhenseur. Ensuite, placer le verre et resserrer le tout en supportant le verre jusqu'à ce qu'il soit solide.</p>
+<p style='text-align: justify;'>Avant de démarrer, on doit installer solidement le verre dans la zone de travail. D'abord, desserrer la butée de la poupée mobile et l'anneau extérieur du préhenseur. Ensuite, placer le verre et resserrer le tout en supportant le verre jusqu'à ce qu'il soit fixé solidement.</p>
 
-<p style='text-align: justify;'>Appuyer sur le bouton de départ sur l'écran tactile et laisser la machine s'occuper du reste du travail</p>
+<p style='text-align: justify;'>Appuyer sur le bouton de départ sur l'écran tactile et laisser la machine s'occuper du reste du travail.</p>
 
 >[!CAUTION]
-> La machine utilise un laser de haute puissance pour graver l'image, ceux-ci peuvent causer de graves blessures aux yeux. Il est fortement recommandé de porter des protections oculaire lorsque le laser est energisé.
+> La machine utilise un laser de haute puissance pour graver l'image, celui-ci peut causer de graves blessures aux yeux. Il est fortement recommandé de porter des protections oculaires lorsque le laser est énergisé.
 
 
 # **Notions préalables**
-<p style='text-align: justify;'>Pour que la fabrication du projet soit agréable, on recommande à l'utilisateur d'avoir quelques notions de base en mécanique, informatique et électronique.</p>
+<p style='text-align: justify;'>Pour que la fabrication du projet soit agréable, il est recommandé d'avoir quelques notions de base en mécanique, informatique et électronique.</p>
 <p style='text-align: justify;'>Voici quelques références qui peuvent être très utile pour en apprendre plus sur un des ces trois sujets:
 
 * [Référence pour la partie informatique](https://www.amazon.ca/Python-Crash-Course-Eric-Matthes/dp/1718502702/ref=asc_df_1718502702/?tag=googleshopc0c-20&linkCode=df0&hvadid=578919340205&hvpos=&hvnetw=g&hvrand=14615890352966404391&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1002632&hvtargid=pla-1654671714701&psc=1&mcid=b5dc4e7daf6e338eb3c0cb4ae4efe4b0)
@@ -22,10 +22,10 @@ Ce repertoire permet à un utilisateur avec des connaissance de base en électro
 * [Référence pour la partie électrique](https://www.amazon.ca/-/fr/Paul-Horowitz/dp/0521809266/ref=sr_1_1?dib=eyJ2IjoiMSJ9.iEOxsXZGsiAjWaIcEQckAJiQIprwDuzaJtznAj2tSah1JGyOVSbQibd0jF6x1p-nu7Hrmu28NnHumndOnmOp9NS-rbWu5UASwNzKOYH6wdEjY_KDI8aUH8GiaYjlle3gthZBCJQtWN86daEu35kFrQ.bXTqj2dlvhBpIh4dh_NwgyRZQ5-nB0XokDwIaGz9pNU&dib_tag=se&hvadid=668413099144&hvdev=c&hvlocphy=1002632&hvnetw=g&hvqmt=e&hvrand=15242463447466099969&hvtargid=kwd-317926173275&hydadcr=3352_13696394&keywords=the+art+of+electronics+horowitz+hill&qid=1710950142&sr=8-1)</p>
 
 # **Pièces à acheter**
-<p style='text-align: justify;'>La liste des pièces à acheter de cette section sert à titre de recommendation. En effet, la majorité des pièces peuvent être substituer par une autre composante similaire. </p>
+<p style='text-align: justify;'>La liste des pièces à acheter de cette section sert à titre de recommandation seulement. En effet, la majorité des pièces peuvent être substituées par une autre composante similaire. </p>
 
 >[!NOTE]
->Cette liste n'inclu pas les consommables comme les boulons, les écrous et les fils électrique.
+>Cette liste n'inclus pas les consommables comme les boulons, les écrous et les fils électrique.
 
 | Pièce       | Coût        | Liens      | Quantité  | 
 | :---------  | :---------: |:---------: |:---------:|
@@ -40,9 +40,9 @@ Ce repertoire permet à un utilisateur avec des connaissance de base en électro
 | RaspberryPi-4  | 104.19$  |[Lien](https://www.amazon.ca/Raspberry-Mod%C3%A8le-2019-Quad-Bluetooth/dp/B07TC2BK1X/ref=sr_1_4_sspa?__mk_fr_CA=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=2R2GN2ET7TF9O&dib=eyJ2IjoiMSJ9.0fJ57wlhk78Jk017stAaA3lolV-JAuvfuVlCFLZApl4hunpdx-3zLPQ1OHipfXXNS883dYJx9s9-gzShQqPcTMGcmT8EhxBIUW-5AM8rNXXW6B2427Pbh-iLrT539K4FYDBC2yD1QTv3EV8fR0ZsBEJ9tdoR3vWNa77wnq_71pyuzy0OJ0JAO-Xs-Vd-CFAzhskWzFI1amGNrfY8AkDUF6LK2tuigdDFRiDMnnfDteC7mvYIHw1EHs7Yb6SF8J6bdw-g2L7Kp1uAfPK-j7GkQtqBTSGQhUJqmq19zephzvk.CJcohr0MgfPe57X3J2P5sCvPY7IOjrVUvPyi3Exs-fE&dib_tag=se&keywords=Raspberry+pi+4&qid=1710957495&sprefix=raspberry+pi+4%2Caps%2C85&sr=8-4-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1&smid=A2748KFO7F9SYK) | 1 |
 
 # **Conception**
-<p style='text-align: justify;'>Cette section montre comment fabriquer, assembler et programmer un exemplaire de Graphicus-03. De plus, on explique certain choix de conception et propose des alternatives ou des façons d'optimiser la graveuse.</p>
+<p style='text-align: justify;'>Cette section montre comment fabriquer, assembler et programmer un exemplaire de Graphicus-03. De plus, nous exposons certains choix de conception et suggérons des alternatives ou des moyens d'optimiser la graveuse.</p>
 
-<p style='text-align: justify;'>Pour rendre cette page moin lourde, on sépare la conception en 3 "wiki" différent. En suivant l'ordre ci-dessous vous êtes en mesure de fabriquer la machine.</p>
+<p style='text-align: justify;'>Pour rendre cette page plus concise, la conception a été séparée en 3 "wikis" différents. En suivant l'ordre ci-dessous vous serez en mesure de fabriquer la machine.</p>
 
 
 * *1.* [Mécanique](https://github.com/S1m0n60/Graphicus-03/wiki/M%C3%A9canique)
