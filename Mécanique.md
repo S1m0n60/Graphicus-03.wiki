@@ -15,7 +15,7 @@ Une fois imprimées, il est recommandé d'assembler les pièces en suivant les d
 | :---------  | :---------:  |:---------: |
 |    Support à écran gauche    | [Lien](https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Impression3D/Support_ecran_gauche.stl)    |1           |
 |    Support à écran droit     | [Lien](https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Impression3D/Support_ecran_gauche.stl)    |1           |
-|    Équerre    | [Liens](https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Impression3D/equerre.STL)    |6           |
+|    Équerre    | [Lien](https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Impression3D/equerre.STL)    |6           |
 |    Support du laser   | [Lien](https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Impression3D/CNC001-2303.STL)    |1           |
 |    Pièce de serrage pour l'arbre    | [Lien](https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Impression3D/CNC001-2204.STL)    |1           |
 |    Support de l'arbre    | [Lien](https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Impression3D/CNC001-2203.STL)    |1           |
@@ -27,7 +27,7 @@ Une fois imprimées, il est recommandé d'assembler les pièces en suivant les d
 |    Support pour les guides   | [Lien](https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Impression3D/CNC001-1002.STL)    |4           |
 |    Capot du boitier électrique    | [Lien](https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Impression3D/BoiteElectrique100.stl)    |1           |
 |    Boitier électrique    | [Lien](https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Impression3D/BoiteElectrique101.stl)    |1           |
-|    Support de l'écran tactile    | [Liens](https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Impression3D/BoiteElectrique103.stl)    |1           |
+|    Support de l'écran tactile    | [Lien](https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Impression3D/BoiteElectrique103.stl)    |1           |
 |    Support de la poupée mobile    | [Lien](https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Impression3D/CNC001-2102.STL)    |1           |
 |    Rail de la poupée mobile    | [Lien](https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Impression3D/CNC001-2103.STL)    |1           |
 
