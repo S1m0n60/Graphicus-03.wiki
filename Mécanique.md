@@ -1,7 +1,7 @@
 # **Conception mécanique**
 <p style='text-align: justify;'>Cette section explique comment fabriquer la partie mécanique du projet.
 
-Avant de commencer l'assemblage, on recommande de faire imprimer toutes les pièces qui sont dans la tableau plus bas dans le document.
+Avant de commencer l'assemblage, il est recommandé de faire imprimer toutes les pièces qui sont dans la tableau plus bas dans le document.
 
 Une fois imprimées, on recommande d'assembler les pièces en suivant les directives proposées dans ce document.</p>
 
