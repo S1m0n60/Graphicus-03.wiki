@@ -1,9 +1,9 @@
 # **Conception mécanique**
 <p style='text-align: justify;'>Cette section explique comment fabriquer la partie mécanique du projet.
 
-Avant de commencer l'assemblage, il est recommandé de faire imprimer toutes les pièces qui sont dans la tableau plus bas dans le document.
+Avant de commencer l'assemblage, il est recommandé de faire imprimer toutes les pièces répertoriées dans le tableau plus bas.
 
-Une fois imprimées, on recommande d'assembler les pièces en suivant les directives proposées dans ce document.</p>
+Une fois imprimées, il est recommandé d'assembler les pièces en suivant les directives proposées dans ce document.</p>
 
 ## **Vue globale**
 <img src= "https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Plan%26Devis/Fichier_PNG/Graphicus-03.png" width="512"/>
@@ -36,12 +36,12 @@ Une fois imprimées, on recommande d'assembler les pièces en suivant les direct
 
 L'équipe propose un profil d'impression. Ce [profil](https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Impression3D/profilImpression.curaprofile) est le même profil "Cura" qui a été utilisé par l'équipe tout au long de la conception mécanique.</p>
 
-## **Chronology d'assemblage**
+## **Chronologie d'assemblage**
 
 ### **1.Cadre**
 <p style='text-align: justify;'>Le cadre est la partie centrale de l'assemblage de la machine. Pour être en mesure de bien l'assembler, il faut avoir les profilés d'aluminium, les plaques de renfort en "T", les équerres, les plaques de renfort triangulaires, les supports à moteur et les supports à plateau.
 
-Les figures suivante montre le resultat attendu à la fin de l'assemblage du cadre et le rail qui est installé sur le cadre. 
+Les figures suivantes montrent le résultat attendu à la fin de l'assemblage du cadre et le rail qui est installé sur le cadre. 
 </p>
 <img src= "https://github.com/S1m0n60/Graphicus-03/blob/main/Mecanique/Plan%26Devis/Fichier_PNG/CNC001-1000.PNG" width="512"/>
 
@@ -49,11 +49,11 @@ Les figures suivante montre le resultat attendu à la fin de l'assemblage du cad
 
 
 <p style='text-align: justify;'>
-Pour rendre l'assemblage plus simple on recommande à l'utilisateur d'utiliser un niveau, un gallon à mesurer et une equerre. De plus, l'utilisation de ces outils permet d'assurer que les prochaines étapes de l'assemblage soit bâti sur des bases solide.
+Pour rendre l'assemblage plus simple, il est recommandé d'utiliser un niveau, un gallon à mesurer et une équerre. De plus, l'utilisation de ces outils permet d'assurer que les prochaines étapes de l'assemblage soient bâties sur des bases solides.
 </p>
 
 ### **2.Préhenseur**
-<p style='text-align: justify;'>L'assemblage du préhenseur est très simple puisqu'elle ne nécessite pas de mesure. Il suffit d'insérer les pièces à leurs endroit prédeterminé. 
+<p style='text-align: justify;'>L'assemblage du préhenseur est très simple puisqu'elle ne nécessite pas de mesure. Il suffit d'insérer les pièces à leur endroit prédéterminé. 
 
 Les figures suivante montrent une vue éclaté du mécanisme principal du moteur et le résultat attendu à la fin de l'assemblage.
 </p>
