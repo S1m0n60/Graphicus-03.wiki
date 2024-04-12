@@ -141,7 +141,7 @@ python3 graphicus03.py
 
 <p style='text-align: justify;'>Une fois démarrée, l'interface d'utilisateur s'ouvrira et la machine va attendre votre choix de gravure. Au choix d'une image, la machine exécutera sa séquence normale.
 
-Félicitations, vous êtes maintenant propriétaire d'une graveuse à verre.
+Félicitations, vous êtes maintenant propriétaire d'une graveuse à verres.
 
 </p>
 
