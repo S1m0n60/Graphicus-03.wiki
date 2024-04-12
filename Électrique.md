@@ -35,7 +35,7 @@ La figure ci-dessous montre le positionnement des différentes cartes.
 La figure ci-dessous montre le circuit à réaliser.
 </p>
 
-<img src= "https://github.com/S1m0n60/Graphicus-03/blob/main/Electrique/laser.PNG" width="512"/>
+<img src= "https://github.com/S1m0n60/Graphicus-03/blob/main/Electrique/laser.PNG" width="100%"/>
 
 <p style='text-align: justify;'>Le circuit peut être réalisé de plusieurs manières différentes. Cependant, il est conseillé de concevoir le circuit sur une plaquette de développement de type "ProtoBoard" en raison de ses connexions soudées, ce qui améliore la fiabilité des contacts.
 </p>
